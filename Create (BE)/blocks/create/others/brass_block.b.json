@@ -7,7 +7,7 @@
         },
         "components": {
             "minecraft:map_color": "#74867C",
-            "minecraft:geometry": "minecraft:geometry.full_block",
+            "minecraft:geometry": {"identifier": "geometry.create.brass_block"},
             "minecraft:material_instances": {
                 "*": {
                     "texture": "create:brass_block",

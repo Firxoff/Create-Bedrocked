@@ -6,7 +6,7 @@
       "menu_category": { "category": "items" }
     },
     "components": {
-      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:geometry": {"identifier": "geometry.create.weathered_iron_block"},
       "minecraft:material_instances": {
         "*": { "texture": "create:weathered_iron_block", "render_method": "opaque" },
         "up": { "texture": "create:weathered_iron_block_top", "render_method": "opaque" },
