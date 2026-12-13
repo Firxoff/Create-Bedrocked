@@ -15,8 +15,9 @@ behavior pack and resource pack sources plus built `.mcaddon` archives.
 
 ## Attribution
 
-The base addon is a Bedrock port of Create, originally authored by Vatonage
-(see `Create (BE)/manifest.json`). This repository contains modifications on top of it.
+Project author: Hermes-Codex. The base addon is a Bedrock port of Create,
+originally authored by Vatonage (see `Create (BE)/manifest.json`); this repository
+contains modifications on top of it.
 
 ## License
 
